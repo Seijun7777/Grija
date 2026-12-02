@@ -1,0 +1,26 @@
+# maven build output
+target/
+
+# intellij idea
+.idea/
+*.iml
+out/
+
+# other ides
+.vscode/
+.settings/
+.classpath
+.project
+*.swp
+
+# macos / windows system files
+.DS_Store
+Thumbs.db
+
+# logs and temp files
+*.log
+*.tmp
+
+# local config with passwords (if you make one)
+*.env
+.env
